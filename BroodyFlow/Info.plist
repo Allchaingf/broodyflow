@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Broody Flow uses the camera to photograph the nest and eggs.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Broody Flow lets you attach nest and egg photos from your library.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Broody Flow can save exported reports and photos.</string>
+</dict>
+</plist>
